@@ -1,0 +1,8 @@
+{
+  "name": "night-shift-boat",
+  "private": true,
+  "scripts": {
+    "blender:qa": "\"${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}\" -b --factory-startup NightShift.blend --python-exit-code 1 -P blender/qa.py -- shots",
+    "blender:export": "npm run blender:qa && \"${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}\" -t 4 -b --factory-startup NightShift.blend --python-exit-code 1 -P blender/export.py"
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08151e">
+<title>夜航 · Night Shift</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#08151e;color:#ecf0ed;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{width:min(92%,940px);min-height:100svh;margin:auto;display:flex;align-items:center;justify-content:space-around;gap:5vw;padding:5vh 0}
+video{display:block;width:min(46vw,50svh);aspect-ratio:9/16;background:#0f222e;box-shadow:0 16px 80px #030b1266}
+article{max-width:335px}
+header,small{font:11px/1.6 ui-monospace,monospace;letter-spacing:.18em;color:#a3b7c5}
+header{color:#e3bd87;display:flex;align-items:center;gap:14px}
+header:before{content:"";width:26px;background:currentColor;height:1px}
+h1{font:400 clamp(52px,6vw,80px)/1.3 "Songti SC",serif;letter-spacing:.12em;margin:18px 0}
+p{color:#c3d0d6;font-size:15px;line-height:2;margin:16px 0 26px}
+nav{display:flex;flex-wrap:wrap;margin-top:40px;gap:20px;border-top:1px solid #29404b;padding-top:20px}
+a{color:#d6e3ea;text-decoration:none;font-size:14px;line-height:1.8}
+a:hover,a:focus-visible{color:#ffce88;text-decoration:underline}
+a:first-child{color:#f8cf96}
+@media(max-width:680px){main{flex-direction:column;align-items:center;justify-content:start;width:100%;padding:0;gap:0}video{width:min(100%,53svh)}article{width:min(88%,400px);max-width:none;padding:28px 0 48px}h1{font-size:44px}p,nav{margin:14px 0}}
+</style>
+<main>
+<video src="NightShift.mp4" poster="NightShift.jpg" aria-label="夜航，海鸟飞过灯火照亮的作业船" controls autoplay muted loop playsinline preload="auto"></video>
+<article>
+<header>NIGHT SHIFT</header>
+<h1>夜航</h1>
+<p>船灯照进海雾，浪尖把倒影分成两道。<br>吊臂慢慢转过来，海鸟掠过桅杆。</p>
+<small>BLENDER / CYCLES<br>1080 × 1920 &nbsp; 24 FPS &nbsp; 00:10</small>
+<nav>
+<a href="NightShift.mp4" download>下载短片 ↓</a>
+<a href="NightShift.jpg" download>剧照 ↓</a>
+<a href="https://github.com/adamjy11/blender-boat">工程文件 ↗</a>
+</nav>
+</article>
+</main>
+</html>
